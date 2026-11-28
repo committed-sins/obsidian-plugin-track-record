@@ -8,6 +8,10 @@ Download the latest version from [GitHub Releases](https://github.com/committed-
 
 **Date/time display format** controls how dates and times appear in history, running timers and interruption reminders, including for older records. The default is `YYYY-MM-DD HH:mm:ss`. Try `DD.MM.YYYY HH:mm` for a day-first display. [Moment format tokens](https://momentjs.com/docs/#/displaying/format/)
 
+## URL
+
+https://obsidian.md/plugins?id=track-record
+
 ## Features
 
 - Start/stop a timer across devices for the current optional user. Without a configured user, only unassigned timers are closed. Starting closes matching open timers at the replacement's start time.
