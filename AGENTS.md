@@ -11,4 +11,4 @@
 - Design for interrupted sessions, repeated statuses and sync conflicts before enabling automatic writes. Observation time is not necessarily the original transition time.
 - Keep private vault data, local paths, credentials and real records out of the repository and test fixtures.
 - The user handles live Obsidian testing by default. Static checks do not establish desktop or mobile behavior.
-- Name agent branches `<agent>/<topic>`, for example `claude/save-backup`: two to four English words in kebab-case that say what the work is about. Rename generated names such as `claude/project-thread-x7k2p9` before the first push.
+- Name branches created by AI tools `<tool>/<topic>`: the tool's own prefix, then two to four English words in kebab-case that say what the work is about, such as `save-backup`. Rename generated names such as `<tool>/project-thread-x7k2p9` before the first push.
